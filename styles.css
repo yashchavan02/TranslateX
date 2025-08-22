@@ -1,0 +1,56 @@
+.goog-te-gadget {
+  color: transparent !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  display: inline !important;
+}
+
+[id=":0.targetLanguage"] {
+  display: inline !important;
+}
+
+.goog-te-combo {
+  border: 2px solid #3c3d37;
+  background-color: transparent;
+  width: 150px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 10px 20px;
+  margin: 2px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  appearance: none;
+  cursor: pointer;
+}
+
+.goog-te-combo:focus {
+  border-color: #000000;
+  outline: 0;
+}
+
+.goog-te-combo:disabled,
+.goog-te-combo[readonly] {
+  border-color: #000000 !important;
+}
+
+.goog-te-combo option {
+  background-color: transparent !important;
+  color: var(--light-black-color);
+}
+
+.VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q {
+  background-color: transparent !important;
+  box-shadow: 0px 0px transparent !important;
+} 
+
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-vH1Gmf,
+.VIpgJd-ZVi9od-xl07Ob-OEVmcd,
+.VIpgJd-ZVi9od-l4eHX-hSRGPd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-suEOdc,
+.VIpgJd-yAWNEb-L7lbkb {
+  display: none !important;
+}
