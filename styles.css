@@ -1,3 +1,9 @@
+body {
+  position: relative;
+  top: 0px !important;
+  left: 0px !important;
+}
+
 .goog-te-gadget {
   color: transparent !important;
   display: flex !important;
